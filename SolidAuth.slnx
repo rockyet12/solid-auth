@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SolidAuth.Api/SolidAuth.Api.csproj" />
+    <Project Path="src/SolidAuth.Application/SolidAuth.Application.csproj" />
+    <Project Path="src/SolidAuth.Contracts/SolidAuth.Contracts.csproj" />
+    <Project Path="src/SolidAuth.Domain/SolidAuth.Domain.csproj" />
+    <Project Path="src/SolidAuth.Infrastructure/SolidAuth.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SolidAuth.IntegrationTests/SolidAuth.IntegrationTests.csproj" />
+    <Project Path="tests/SolidAuth.UnitTests/SolidAuth.UnitTests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SolidAuth — Login y registro</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="card">
+        <header class="brand">
+          <h1>SolidAuth</h1>
+          <p class="subtitle">Registro y login sobre una API .NET con JWT y capas SOLID.</p>
+        </header>
+
+        <div class="tabs" role="tablist">
+          <button class="tab is-active" data-view="login" role="tab">Iniciar sesión</button>
+          <button class="tab" data-view="register" role="tab">Crear cuenta</button>
+        </div>
+
+        <form id="login-form" class="form is-active" data-view="login" novalidate>
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="username" required />
+          </label>
+          <label>
+            Contraseña
+            <input type="password" name="password" autocomplete="current-password" required />
+          </label>
+          <button type="submit">Entrar</button>
+        </form>
+
+        <form id="register-form" class="form" data-view="register" novalidate>
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="username" required />
+          </label>
+          <label>
+            Contraseña
+            <input type="password" name="password" autocomplete="new-password" minlength="10" required />
+            <small>Mínimo 10 caracteres, con al menos una letra y un número.</small>
+          </label>
+          <button type="submit">Crear cuenta</button>
+        </form>
+
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+      </section>
+
+      <section id="session" class="card session" hidden>
+        <h2>Sesión activa</h2>
+        <dl>
+          <dt>Usuario</dt>
+          <dd id="session-user"></dd>
+          <dt>Rol</dt>
+          <dd id="session-role"></dd>
+        </dl>
+        <div class="actions">
+          <button id="profile-button" type="button">Probar /api/profile</button>
+          <button id="logout-button" type="button" class="ghost">Cerrar sesión</button>
+        </div>
+        <pre id="profile-output" class="output" hidden></pre>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

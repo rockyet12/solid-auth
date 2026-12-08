@@ -1,0 +1,29 @@
+# .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# SQLite (dev)
+*.db
+*.db-shm
+*.db-wal
+
+# Secretos y entorno
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+
+# Tests
+coverage/
+TestResults/
+*.trx
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

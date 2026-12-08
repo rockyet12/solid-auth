@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>SolidAuth.Application</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SolidAuth.Domain\SolidAuth.Domain.csproj" />
+    <ProjectReference Include="..\SolidAuth.Contracts\SolidAuth.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>
